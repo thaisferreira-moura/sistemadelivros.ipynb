@@ -1,6 +1,6 @@
 # 📚🚀 Sistema de Livros em Python - Concluído 🚀📚
 
-\<p align="center">   \<a href="#-descrição-do-entregável">Descrição do Entregável\</a> •   \<a href="#-sobre-o-projeto">Sobre\</a> •   \<a href="#-layout">Layout\</a> •   \<a href="#-como-executar-o-projeto">Como executar\</a> •   \<a href="#-tecnologias">Tecnologias\</a> •   \<a href="#-autor">Autor\</a> •   \<a href="#-licença">Licença\</a> \</p>
+\<p align="center">   \<a href="#-descrição-do-entregável">Descrição do Entregável\</a> •   \<a href="#-sobre-o-projeto">Sobre\</a> • \<a href="#-como-executar-o-projeto">Como executar\</a> •   \<a href="#-tecnologias">Tecnologias\</a> •   \<a href="#-autor">Autor\</a> •   \<a href="#-licença">Licença\</a> \</p>
 
 ---
 
@@ -21,16 +21,6 @@ O sistema permite realizar o gerenciamento de livros através de um menu interat
 Além disso, o projeto conta com armazenamento de dados em arquivo JSON, permitindo que os livros cadastrados permaneçam salvos mesmo após o encerramento do programa.
 
 O desenvolvimento teve como foco a prática de **estruturas condicionais, estruturas de repetição, listas, dicionários, manipulação de arquivos e persistência de dados**.
-
----
-
-## 🎨 Layout
-
-O sistema possui uma interface executada diretamente pelo terminal, apresentando um menu interativo para facilitar a utilização.
-
-\<!-- Insira aqui uma captura de tela atualizada do sistema -->
-
-
 
 ---
 
